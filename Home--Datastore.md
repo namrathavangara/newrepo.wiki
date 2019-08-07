@@ -14,8 +14,8 @@ Single object operations are atomic
 Storage Classes Standard
 
 Used for high availability and high performance and throughput
-faster retrieval always available
-used for content delivery, gaming and mobile application and big data analytics
+faster retrieval always availableused for content delivery, gaming and mobile application and big data analytics
+
 Intelligent Tiering
 
 This is used when we aren't sure about the access patterns of the objects
